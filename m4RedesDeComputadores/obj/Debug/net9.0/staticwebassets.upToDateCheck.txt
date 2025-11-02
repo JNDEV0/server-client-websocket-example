@@ -1,0 +1,5 @@
+wwwroot\file1.txt
+wwwroot\file2.txt
+wwwroot\file3.png
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadores\wwwroot\file2.txt
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadores\wwwroot\file1.txt

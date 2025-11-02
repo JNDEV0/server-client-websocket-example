@@ -1,0 +1,18 @@
+@model IEnumerable<string>
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>File List</title>
+    </head>
+    <body>
+        <h1>File List</h1>
+        <ul>
+            @* Itera sobre cada nome de arquivos na pasta wwwroot, passado pelo model, criando entradas <li> na lista *@
+            @foreach (var file in Model)
+            {
+                <li class="file-item" data-filename="@file"><a href="#" onclick="download('@file')">@file</a></li>
+            }
+        </ul>
+    </body>
+</html>

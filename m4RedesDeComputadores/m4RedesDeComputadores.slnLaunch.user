@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "m4RedesDeComputadores.csproj",
+        "Action": "StartWithoutDebugging",
+        "DebugTarget": "http"
+      },
+      {
+        "Path": "..\\m4RedesDeComputadoresClient\\m4RedesDeComputadoresClient.csproj",
+        "Action": "StartWithoutDebugging",
+        "DebugTarget": "m4RedesDeComputadoresClient"
+      }
+    ]
+  }
+]

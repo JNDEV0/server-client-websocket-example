@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\ExemploEnvioObjetos\\m4RedesDeComputadores\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8AE69D9-FD45-4165-A725-B60972ABA577}|..\\m4RedesDeComputadoresClient\\m4RedesDeComputadoresClient.csproj|c:\\users\\user\\desktop\\exemploenvioobjetos\\m4redesdecomputadoresclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E23707-F2C1-42A7-911D-CA7F9FFF12D9}|m4RedesDeComputadores.csproj|c:\\users\\user\\desktop\\exemploenvioobjetos\\m4redesdecomputadores\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E23707-F2C1-42A7-911D-CA7F9FFF12D9}|m4RedesDeComputadores.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E23707-F2C1-42A7-911D-CA7F9FFF12D9}|m4RedesDeComputadores.csproj|c:\\users\\user\\desktop\\exemploenvioobjetos\\m4redesdecomputadores\\wwwroot\\file1.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{31E23707-F2C1-42A7-911D-CA7F9FFF12D9}|m4RedesDeComputadores.csproj|solutionrelative:wwwroot\\file1.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E23707-F2C1-42A7-911D-CA7F9FFF12D9}|m4RedesDeComputadores.csproj|c:\\users\\user\\desktop\\exemploenvioobjetos\\m4redesdecomputadores\\wwwroot\\file2.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{31E23707-F2C1-42A7-911D-CA7F9FFF12D9}|m4RedesDeComputadores.csproj|solutionrelative:wwwroot\\file2.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\ExemploEnvioObjetos\\m4RedesDeComputadoresClient\\Program.cs",
+              "RelativeDocumentMoniker": "..\\m4RedesDeComputadoresClient\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\ExemploEnvioObjetos\\m4RedesDeComputadoresClient\\Program.cs",
+              "RelativeToolTip": "..\\m4RedesDeComputadoresClient\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:03:37.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\ExemploEnvioObjetos\\m4RedesDeComputadores\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\ExemploEnvioObjetos\\m4RedesDeComputadores\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T07:54:35.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "file2.txt",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\ExemploEnvioObjetos\\m4RedesDeComputadores\\wwwroot\\file2.txt",
+              "RelativeDocumentMoniker": "wwwroot\\file2.txt",
+              "ToolTip": "C:\\Users\\User\\Desktop\\ExemploEnvioObjetos\\m4RedesDeComputadores\\wwwroot\\file2.txt",
+              "RelativeToolTip": "wwwroot\\file2.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-02T07:46:00.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "file1.txt",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\ExemploEnvioObjetos\\m4RedesDeComputadores\\wwwroot\\file1.txt",
+              "RelativeDocumentMoniker": "wwwroot\\file1.txt",
+              "ToolTip": "C:\\Users\\User\\Desktop\\ExemploEnvioObjetos\\m4RedesDeComputadores\\wwwroot\\file1.txt",
+              "RelativeToolTip": "wwwroot\\file1.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-02T07:45:56.983Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 383,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{be4d7042-ba3f-11d2-840e-00c04f9902c1}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

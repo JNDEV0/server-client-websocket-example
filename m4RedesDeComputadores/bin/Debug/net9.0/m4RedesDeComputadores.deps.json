@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "m4RedesDeComputadores/1.0.0": {
+        "runtime": {
+          "m4RedesDeComputadores.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "m4RedesDeComputadores/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

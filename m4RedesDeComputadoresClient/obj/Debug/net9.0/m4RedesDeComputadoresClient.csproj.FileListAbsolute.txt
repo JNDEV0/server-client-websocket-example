@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\obj\Debug\net9.0\m4RedesDeComputadoresClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\obj\Debug\net9.0\m4RedesDeComputadoresClient.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\obj\Debug\net9.0\m4RedesDeComputadoresClient.AssemblyInfo.cs
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\obj\Debug\net9.0\m4RedesDeComputadoresClient.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\bin\Debug\net9.0\m4RedesDeComputadoresClient.exe
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\bin\Debug\net9.0\m4RedesDeComputadoresClient.deps.json
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\bin\Debug\net9.0\m4RedesDeComputadoresClient.runtimeconfig.json
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\bin\Debug\net9.0\m4RedesDeComputadoresClient.dll
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\bin\Debug\net9.0\m4RedesDeComputadoresClient.pdb
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\obj\Debug\net9.0\m4RedesDeComputadoresClient.dll
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\obj\Debug\net9.0\refint\m4RedesDeComputadoresClient.dll
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\obj\Debug\net9.0\m4RedesDeComputadoresClient.pdb
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\obj\Debug\net9.0\m4RedesDeComputadoresClient.genruntimeconfig.cache
+C:\Users\User\Desktop\ExemploEnvioObjetos\m4RedesDeComputadoresClient\obj\Debug\net9.0\ref\m4RedesDeComputadoresClient.dll
